@@ -1,6 +1,6 @@
 import React from 'react';
 import type { PropsWithChildren } from 'react';
-import './AppWrapper.scss';
+import './AppWrapper.module.scss';
 
 // interface AppWrapperProps {}
 

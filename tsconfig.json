@@ -1,38 +1,56 @@
 {
   "compilerOptions": {
     /* Visit https://aka.ms/tsconfig.json to read more about this file */
-
     /* Basic Options */
     "target": "ESNext",
     "useDefineForClassFields": true,
-    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+    "lib": [
+      "DOM",
+      "DOM.Iterable",
+      "ESNext"
+    ],
     "allowJs": false,
-
     /* Strict Type-Checking Options */
     "strict": true,
-
     /* Module Resolution Options */
     "module": "ESNext",
-    "moduleResolution": "Node",
-    "esModuleInterop": false,
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
-    "baseUrl": "./",
     "paths": {
-      "@/*": ["src/*"],
-      "~/*": ["./*"]
+      "@/*": [
+        "./src/*"
+      ],
+      "~/*": [
+        "./*"
+      ]
     },
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
-    "jsx": "react",
-
+    "jsx": "react-jsx",
     /* Experimental Options */
-    "experimentalDecorators": false,        /* Enables experimental support for ES7 decorators. */
-    "emitDecoratorMetadata": false,         /* Enables experimental support for emitting type metadata for decorators. */
-
-    /* Advanced Options */
+    "experimentalDecorators": false, /* Enables experimental support for ES7 decorators. */
+    "emitDecoratorMetadata": false, /* Enables experimental support for emitting type metadata for decorators. */ /* Advanced Options */
     "skipLibCheck": false,
     "forceConsistentCasingInFileNames": true,
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
   },
-  "include": ["./src"]
+  "include": [
+    "./src",
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
 }

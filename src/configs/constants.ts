@@ -1,8 +1,8 @@
 /** Site Metadata */
-export const TITLE = APP_ENV.TITLE;
-export const PAGE_URL = APP_ENV.PAGE_URL;
-export const REPO_OWNER = APP_ENV.REPO_OWNER;
-export const REPO_NAME = APP_ENV.REPO_NAME;
+export const TITLE = process.env.NEXT_PUBLIC_TITLE;
+export const PAGE_URL = process.env.NEXT_PUBLIC_PAGE_URL;
+export const REPO_OWNER = process.env.NEXT_PUBLIC_REPO_OWNER;
+export const REPO_NAME = process.env.NEXT_PUBLIC_REPO_NAME;
 
 /** API Key */
-export const GA_TRACKING_ID = APP_ENV.GA_TRACKING_ID;
+export const GA_TRACKING_ID = process.env.NEXT_PUBLIC_GA_TRACKING_ID;

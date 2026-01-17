@@ -1,5 +1,4 @@
-import React from 'react';
-import './Counter.scss';
+import './Counter.module.scss';
 
 interface CounterProps {
   increment: () => void;
@@ -7,7 +6,7 @@ interface CounterProps {
   count: number;
 }
 
-function Counter(props: CounterProps): JSX.Element {
+function Counter(props: CounterProps) {
   const { count, increment, decrement } = props;
   return (
     <div className="container">

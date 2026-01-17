@@ -1,5 +1,6 @@
-import React, { useCallback } from 'react';
-import './Footer.scss';
+"use client";
+import { useCallback } from 'react';
+import './Footer.module.scss';
 
 import ReactGA from 'react-ga4';
 
